@@ -1,4 +1,4 @@
-# NavAura
+# DonationApp(to be titled...)
 [This is an app that seeks out donations and the money goes towards an organization that I am a part of. The app will also have a rating functionality where users can rate which programs would be best for the students that the money is ultimately going towards. They could also rate the programs that they would be more likely to donate towards. Users can see the grades for each program and thus choose which ones to donate towards.]
 ​
 ## Audience
